@@ -1,0 +1,31 @@
+{
+  "name": "outer-comments",
+  "displayName": "Outer Comments",
+  "description": "Snippets for 80-character outer block comments and 76-character inner block comments.",
+  "version": "0.0.1",
+  "license": "Unlicense",
+  "publisher": "reed-anderson",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "main": "./extension.js",
+  "icon": "images/icon.png",
+  "contributes": {
+    "snippets": [
+      {
+        "path": "./snippets/comments.code-snippets"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "outerComments.tree",
+          "name": "Outer Comments"
+        }
+      ]
+    }
+  }
+}

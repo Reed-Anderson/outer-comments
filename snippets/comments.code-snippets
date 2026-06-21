@@ -1,0 +1,43 @@
+{
+  "Outer Comment": {
+    "scope": "c,cpp,csharp,java,javascript,javascriptreact,typescript,typescriptreact,go,rust,php,css,scss,less,swift,kotlin,dart,objective-c,objective-cpp,scala,groovy,shaderlab",
+    "prefix": "outercomment",
+    "body": [
+      "/*******************************************************************************",
+      " *",
+      " * ${1:comment}",
+      " *",
+      " ******************************************************************************/"
+    ],
+    "description": "80-character-wide block comment, 5 lines tall, text centered vertically"
+  },
+  "Inner Comment": {
+    "scope": "c,cpp,csharp,java,javascript,javascriptreact,typescript,typescriptreact,go,rust,php,css,scss,less,swift,kotlin,dart,objective-c,objective-cpp,scala,groovy,shaderlab",
+    "prefix": "innercomment",
+    "body": [
+      "/***************************************************************************",
+      " * ${1:comment}",
+      " **************************************************************************/"
+    ],
+    "description": "76-character-wide block comment, 3 lines tall, for one indent level"
+  },
+  "Outer Comments Docs": {
+    "scope": "markdown",
+    "prefix": "outercommentsdocs",
+    "body": [
+      "## Comment Conventions",
+      "",
+      "This project uses the **Outer Comments** VS Code extension for block comments in C-family languages.",
+      "",
+      "- `outercomment` — an 80-character-wide block comment for top-level section headers. The first text line becomes its label.",
+      "- `innercomment` — a 76-character-wide block comment, indented one level, for subsections within an outer comment. The first text line becomes its label.",
+      "",
+      "Extra lines (for example a `Purpose:` line) can be added before the closing border — only the first text line is used as the label.",
+      "",
+      "Use the Explorer's \"Outer Comments\" view to navigate between these comments by line number; inner comments nest under whichever outer comment precedes them.",
+      "",
+      "Follow this convention for block comments instead of ad-hoc styles."
+    ],
+    "description": "Insert a Comment Conventions section documenting outercomment/innercomment for CLAUDE.md"
+  }
+}

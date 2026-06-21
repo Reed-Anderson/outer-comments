@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p .vscode)",
+      "Bash(code --version)",
+      "Bash(code --extensionDevelopmentPath=\"/c/Users/reedi/projects/outer-comments\")",
+      "Bash(code --new-window --extensionDevelopmentPath=\"/c/Users/reedi/projects/outer-comments\")"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\reedi\\projects\\outer-comments"
+    ]
+  }
+}
