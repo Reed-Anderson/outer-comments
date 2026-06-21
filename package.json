@@ -2,11 +2,15 @@
   "name": "outer-comments",
   "displayName": "Outer Comments",
   "description": "Snippets for 80-character outer block comments and 76-character inner block comments.",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "license": "Unlicense",
   "publisher": "reed-anderson",
   "engines": {
     "vscode": "^1.74.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Reed-Anderson/outer-comments.git"
   },
   "categories": [
     "Snippets"
@@ -23,7 +27,8 @@
       "explorer": [
         {
           "id": "outerComments.tree",
-          "name": "Outer Comments"
+          "name": "Outer Comments",
+          "icon": "images/view-icon.svg"
         }
       ]
     }
